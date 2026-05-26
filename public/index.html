@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumina Blog — Modern Writing Platform</title>
+  <meta name="description" content="Lumina Blog: A premium, modern blogging platform to create, share, and discover insightful articles on tech, design, life, and more." />
+  <meta property="og:title" content="Lumina Blog — Modern Writing Platform" />
+  <meta property="og:description" content="A premium glassmorphic blogging experience for writers and readers." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Background Orbs -->
+  <div class="bg-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main Navigation">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo" id="nav-logo-link" aria-label="Go to Lumina Blog home">
+        <span class="logo-icon" aria-hidden="true">✦</span>
+        <span class="logo-text">Lumina</span>
+      </a>
+
+      <div class="nav-links" id="nav-links" role="menubar">
+        <button class="nav-link active" id="nav-home" role="menuitem" aria-current="page">Home</button>
+        <button class="nav-link" id="nav-write" role="menuitem">Write</button>
+      </div>
+
+      <div class="nav-auth" id="nav-auth">
+        <!-- Filled by JS -->
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main App Shell -->
+  <main class="app-shell" id="app-shell" role="main">
+    <!-- Views injected by app.js -->
+  </main>
+
+  <!-- Toast Notification -->
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Global Modal Overlay -->
+  <div class="modal-overlay" id="modal-overlay" role="dialog" aria-modal="true" aria-label="Authentication" hidden>
+    <div class="modal-card" id="modal-card">
+      <!-- Auth modal content injected by JS -->
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
